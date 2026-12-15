@@ -1,1 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARMST — Legal</title>
 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101113;
+    color: #f1f1f1;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #292a2d;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #777;
+    font-weight: 400;
+}
+
+.language {
+    display: flex;
+    gap: 8px;
+}
+
+.language button {
+    background: none;
+    border: none;
+    color: #777;
+    cursor: pointer;
+    font-size: 13px;
+    padding: 6px;
+}
+
+.language button.active {
+    color: #fff;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.content {
+    max-width: 650px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #999;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 45px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.buttons a {
+    text-decoration: none;
+    color: #eee;
+    border: 1px solid #414246;
+    padding: 17px 28px;
+    min-width: 220px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.2s;
+}
+
+.buttons a:hover {
+    background: #eee;
+    color: #101113;
+    border-color: #eee;
+}
+
+footer {
+    border-top: 1px solid #292a2d;
+    padding: 22px;
+    text-align: center;
+    color: #666;
+    font-size: 12px;
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 29px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .buttons a {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ARMST <span>LEGAL</span></div>
+
+    <div class="language">
+        <button class="active" onclick="setLanguage('en')" id="en">EN</button>
+        <button onclick="setLanguage('ru')" id="ru">RU</button>
+    </div>
+</header>
+
+<main>
+    <div class="content">
+
+        <h1 id="title">LEGAL INFORMATION</h1>
+
+        <p class="description" id="description">
+            Official legal documentation for ARMST Platform.
+            Here you can find information about our privacy practices
+            and the terms governing the use of ARMST services.
+        </p>
+
+        <div class="buttons">
+            <a href="privacy-policy/">PRIVACY POLICY</a>
+            <a href="terms-of-service/">TERMS OF SERVICE</a>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    © 2026 ARMST PLATFORM. ALL RIGHTS RESERVED.
+</footer>
+
+<script>
+function setLanguage(lang) {
+    document.documentElement.lang = lang;
+
+    document.getElementById('en').classList.toggle('active', lang === 'en');
+    document.getElementById('ru').classList.toggle('active', lang === 'ru');
+
+    if (lang === 'ru') {
+        document.getElementById('title').textContent = 'ЮРИДИЧЕСКАЯ ИНФОРМАЦИЯ';
+
+        document.getElementById('description').textContent =
+            'Официальная юридическая документация ARMST Platform. ' +
+            'Здесь вы можете ознакомиться с политикой конфиденциальности ' +
+            'и условиями использования сервисов ARMST.';
+    } else {
+        document.getElementById('title').textContent = 'LEGAL INFORMATION';
+
+        document.getElementById('description').textContent =
+            'Official legal documentation for ARMST Platform. ' +
+            'Here you can find information about our privacy practices ' +
+            'and the terms governing the use of ARMST services.';
+    }
+}
+</script>
+
+</body>
+</html>

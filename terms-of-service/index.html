@@ -1,1 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARMST — Terms of Service</title>
 
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#101113;color:#e8e8e8;font-family:Arial,sans-serif;line-height:1.75}
+header{height:70px;border-bottom:1px solid #292a2d;display:flex;align-items:center;justify-content:space-between;padding:0 7%}
+.logo{font-weight:bold;letter-spacing:3px}
+.logo span{color:#777;font-weight:normal}
+.lang button{background:none;border:0;color:#777;padding:8px;cursor:pointer}
+.lang button.active{color:white}
+main{max-width:900px;margin:65px auto;padding:0 25px 80px}
+h1{font-size:32px;letter-spacing:1px;margin-bottom:10px}
+.updated{font-size:12px;color:#777;margin-bottom:35px}
+.intro{color:#aaa;margin-bottom:35px}
+h2{font-size:17px;margin:35px 0 12px;color:#fff}
+p,li{font-size:14px;color:#aaa;margin-bottom:12px}
+ul{padding-left:23px}
+a{color:#ddd}
+footer{text-align:center;border-top:1px solid #292a2d;padding:22px;color:#666;font-size:12px}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ARMST <span>LEGAL</span></div>
+<div class="lang">
+<button onclick="setLang('en')" id="en" class="active">EN</button>
+<button onclick="setLang('ru')" id="ru">RU</button>
+</div>
+</header>
+
+<main>
+
+<h1 id="title">TERMS OF SERVICE</h1>
+<div class="updated" id="updated">Last updated: December 15, 2026</div>
+
+<div id="content">
+
+<p class="intro">
+These Terms of Service govern access to and use of ARMST
+applications, Discord integrations and related services.
+By using ARMST services, you agree to these Terms.
+</p>
+
+<h2>1. About the Services</h2>
+<p>
+ARMST Platform provides community gaming services,
+including game servers, Discord applications, interactive
+features and related infrastructure.
+</p>
+
+<h2>2. Eligibility</h2>
+<p>
+You may use ARMST services only if you meet the minimum
+age requirements established by Discord and applicable law.
+</p>
+<p>
+You are responsible for maintaining the security of your
+Discord account and for all activity performed through it.
+</p>
+
+<h2>3. Account Association</h2>
+<p>
+Certain ARMST features require associating a Discord account
+with an in-game identity through an Arma ID.
+</p>
+<p>
+You are responsible for providing accurate information.
+You must not use another person's Arma ID or attempt to
+impersonate another user.
+</p>
+
+<h2>4. Acceptable Use</h2>
+<p>You agree not to:</p>
+<ul>
+<li>Use ARMST applications to disrupt or compromise services.</li>
+<li>Attempt unauthorized access to ARMST systems or databases.</li>
+<li>Exploit bugs or vulnerabilities for unauthorized purposes.</li>
+<li>Submit false or misleading account information.</li>
+<li>Interfere with other users' access to ARMST services.</li>
+<li>Use ARMST services in violation of Discord's Terms,
+Community Guidelines or Developer Policies.</li>
+</ul>
+
+<h2>5. Game Administration</h2>
+<p>
+ARMST may provide administrative tools and integrations
+for managing in-game accounts and characters.
+</p>
+<p>
+Such operations may include whitelist management,
+account association, character wipes and other
+game-related administrative actions.
+</p>
+<p>
+Certain operations may be irreversible. Users should
+carefully review actions before confirming them.
+Administrative actions may also be performed by authorized
+ARMST personnel in accordance with project rules.
+</p>
+
+<h2>6. Availability and Changes</h2>
+<p>
+ARMST services are provided on an ongoing basis, but
+continuous availability is not guaranteed.
+</p>
+<p>
+We may modify, suspend or discontinue individual features
+for maintenance, security, technical or operational reasons.
+</p>
+
+<h2>7. Suspension and Termination</h2>
+<p>
+ARMST may restrict or suspend access to its services
+when a user violates these Terms, project rules,
+or applicable platform policies.
+</p>
+<p>
+Users may stop using ARMST services at any time.
+Requests concerning account data deletion are handled
+in accordance with the ARMST Privacy Policy.
+</p>
+
+<h2>8. Intellectual Property</h2>
+<p>
+ARMST names, branding, original content, software and
+other project materials are owned by ARMST or their
+respective rights holders.
+</p>
+<p>
+You may not copy, redistribute or commercially exploit
+ARMST materials without appropriate authorization.
+</p>
+
+<h2>9. Third-Party Services</h2>
+<p>
+ARMST integrates with third-party services, including Discord
+and game server hosting infrastructure.
+</p>
+<p>
+Your use of those services is also subject to their
+respective terms and policies.
+ARMST is not responsible for independent service outages
+or changes made by third-party providers.
+</p>
+<p>
+Discord:
+<a href="https://discord.com/terms" target="_blank">Terms of Service</a>.
+</p>
+
+<h2>10. Disclaimer</h2>
+<p>
+ARMST services are provided on an "as is" and
+"as available" basis to the extent permitted by law.
+We do not guarantee uninterrupted operation,
+error-free functionality or permanent availability
+of any particular feature.
+</p>
+
+<h2>11. Changes to These Terms</h2>
+<p>
+These Terms may be updated as ARMST services evolve.
+The latest version will be published on this page.
+Continued use of ARMST services after changes take
+effect constitutes acceptance of the updated Terms
+where permitted by applicable law.
+</p>
+
+<h2>12. Contact</h2>
+<p>
+For questions regarding these Terms, contact the
+ARMST administration through the official ARMST
+Discord community.
+</p>
+
+</div>
+</main>
+
+<footer>© 2026 ARMST PLATFORM. ALL RIGHTS RESERVED.</footer>
+
+<script>
+const translations = {
+en: document.getElementById('content').innerHTML,
+ru: `
+<p class="intro">Настоящие Условия использования регулируют
+доступ к приложениям ARMST, интеграциям Discord
+и связанным сервисам. Используя сервисы ARMST,
+вы соглашаетесь с настоящими Условиями.</p>
+
+<h2>1. О сервисах</h2>
+<p>ARMST Platform предоставляет игровые сервисы сообщества,
+включая игровые серверы, Discord-приложения,
+интерактивные функции и связанную инфраструктуру.</p>
+
+<h2>2. Право на использование</h2>
+<p>Использовать сервисы ARMST могут лица, достигшие
+минимального возраста, установленного Discord
+и применимым законодательством.</p>
+<p>Пользователь несёт ответственность за безопасность
+своего Discord-аккаунта и действия, совершаемые через него.</p>
+
+<h2>3. Привязка аккаунта</h2>
+<p>Некоторые функции ARMST требуют привязки Discord-аккаунта
+к игровой личности посредством Arma ID.</p>
+<p>Пользователь обязан предоставлять достоверные сведения.
+Запрещено использовать чужой Arma ID или выдавать себя
+за другого пользователя.</p>
+
+<h2>4. Правила использования</h2>
+<p>Пользователь обязуется не:</p>
+<ul>
+<li>Использовать приложения ARMST для нарушения работы сервисов.</li>
+<li>Пытаться получить несанкционированный доступ
+к системам или базам данных ARMST.</li>
+<li>Использовать ошибки и уязвимости в неправомерных целях.</li>
+<li>Предоставлять ложные или вводящие в заблуждение сведения.</li>
+<li>Мешать другим пользователям пользоваться сервисами ARMST.</li>
+<li>Использовать сервисы с нарушением Условий Discord,
+Community Guidelines или Developer Policies.</li>
+</ul>
+
+<h2>5. Игровое администрирование</h2>
+<p>ARMST может предоставлять административные инструменты
+и интеграции для управления игровыми аккаунтами и персонажами.</p>
+<p>Такие операции могут включать управление Whitelist,
+привязку аккаунтов, вайпы персонажей и другие
+административные игровые действия.</p>
+<p>Некоторые операции могут быть необратимыми.
+Пользователям следует внимательно проверять действия
+перед подтверждением.</p>
+<p>Административные операции также могут выполняться
+уполномоченными представителями ARMST в соответствии
+с правилами проекта.</p>
+
+<h2>6. Доступность и изменения</h2>
+<p>Сервисы ARMST предоставляются на постоянной основе,
+однако их непрерывная доступность не гарантируется.</p>
+<p>Мы можем изменять, приостанавливать или прекращать
+работу отдельных функций по техническим причинам,
+для обслуживания, безопасности или других
+операционных потребностей.</p>
+
+<h2>7. Ограничение и прекращение доступа</h2>
+<p>ARMST может ограничить или приостановить доступ
+к своим сервисам при нарушении настоящих Условий,
+правил проекта или применимых политик платформ.</p>
+<p>Пользователь может прекратить использование ARMST
+в любое время. Запросы на удаление данных обрабатываются
+в соответствии с Политикой конфиденциальности ARMST.</p>
+
+<h2>8. Интеллектуальная собственность</h2>
+<p>Название ARMST, фирменный стиль, оригинальные материалы,
+программное обеспечение и другие материалы проекта
+принадлежат ARMST или соответствующим правообладателям.</p>
+<p>Копирование, распространение или коммерческое
+использование материалов ARMST без соответствующего
+разрешения не допускается.</p>
+
+<h2>9. Сторонние сервисы</h2>
+<p>ARMST интегрируется со сторонними сервисами,
+включая Discord и инфраструктуру игровых хостингов.</p>
+<p>Использование таких сервисов также регулируется
+их собственными условиями и политиками.</p>
+<p>ARMST не несёт ответственности за независимые сбои
+или изменения, осуществляемые сторонними провайдерами.</p>
+<p>Discord:
+<a href="https://discord.com/terms" target="_blank">Условия использования</a>.</p>
+
+<h2>10. Отказ от гарантий</h2>
+<p>В пределах, разрешённых законодательством,
+сервисы ARMST предоставляются на условиях
+«как есть» и «по мере доступности».</p>
+<p>Мы не гарантируем непрерывную работу,
+отсутствие ошибок или постоянную доступность
+отдельных функций.</p>
+
+<h2>11. Изменения условий</h2>
+<p>Условия могут обновляться по мере развития ARMST.
+Актуальная версия публикуется на этой странице.</p>
+<p>Продолжение использования сервисов после вступления
+изменений в силу означает принятие обновлённых условий
+в той мере, в которой это допускается законом.</p>
+
+<h2>12. Контакты</h2>
+<p>По вопросам настоящих Условий можно обратиться
+к администрации через официальное сообщество
+ARMST в Discord.</p>
+`
+};
+
+function setLang(lang) {
+document.documentElement.lang = lang;
+document.getElementById('content').innerHTML = translations[lang];
+document.getElementById('title').textContent =
+lang === 'ru' ? 'УСЛОВИЯ ИСПОЛЬЗОВАНИЯ' : 'TERMS OF SERVICE';
+document.getElementById('updated').textContent =
+lang === 'ru' ? 'Последнее обновление: 15 декабря 2026 г.' :
+'Last updated: December 15, 2026';
+document.getElementById('en').classList.toggle('active',lang==='en');
+document.getElementById('ru').classList.toggle('active',lang==='ru');
+}
+</script>
+</body>
+</html>
